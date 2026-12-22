@@ -12,7 +12,7 @@ import httpx
 from mcp.server.fastmcp import FastMCP
 from mcp.types import ToolAnnotations
 
-__version__ = "1.0.4"
+__version__ = "1.0.5"
 
 # Connection to the one P5 server this MCP server works with. Host, user and
 # password must be set in the MCP client's configuration; the port defaults to

@@ -1,6 +1,6 @@
 [project]
 name = "archiware-p5-mcp"
-version = "1.0.4"
+version = "1.0.5"
 description = "Archiware P5 MCP server"
 requires-python = ">=3.10"
 dependencies = [

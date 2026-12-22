@@ -8,7 +8,7 @@ This file is not a document to review or summarise. Loading it starts the work: 
 
 ## Start
 
-1. You need an environment in which you can run commands and which reaches the P5 server. If you don't have that, say so and stop here. On Windows with PowerShell, the differences in the section "On Windows" below apply.
+1. You need an environment in which you can run commands on the user's computer and which reaches the P5 server. If you cannot run commands, for example because you are a chat in the web browser or the normal chat of a desktop app, do not try to work around it and do not answer questions about P5 from memory. Tell the user in their language: from this chat you cannot reach their computer or their network, and so not their P5 server either. They need to switch to an AI app that can run commands on their computer, for example Codex in the ChatGPT desktop app or the Code area of Claude Desktop (Claude Code), open the folder `P5-AI-Basics` there and start again. Then stop. On Windows with PowerShell, the differences in the section "On Windows" below apply.
 2. Address and login are in the file `~/.p5netrc`. Check whether it exists without opening it. If it is missing, have the user create it with the script `p5-connect.sh` (on Windows `p5-connect.ps1`), which is in the same folder as this file:
 
        bash <folder of this file>/p5-connect.sh

@@ -2,7 +2,7 @@
   "manifest_version": "0.4",
   "name": "archiware-p5",
   "display_name": "Archiware P5",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Set up, operate and check your Archiware P5 server (8.1 or later) in your own words. New: for now, please use it with a P5 test system, not in production.",
   "author": {
     "name": "Archiware",

@@ -34,7 +34,7 @@ You need P5 8.1 or later, Claude Desktop on macOS or Windows, and internet acces
 
 ## Start with P5 AI Basics
 
-You need P5 8.1 or later and an AI app that can run commands on your computer. The example uses Codex.
+You need P5 8.1 or later and an AI app that can run commands on your computer, such as Codex in the ChatGPT desktop app or the Code area of Claude Desktop (Claude Code). Your P5 server is in your own network, and only commands on your computer can reach it. A chat in the web browser runs at the provider and cannot reach your network, and the normal chat in Claude Desktop or the ChatGPT app cannot run commands. If you start P5 AI Basics there, the AI tells you to switch. The example uses Codex.
 
 1. Download `P5-AI-Basics.zip` from the [Releases](https://github.com/archiware/p5-ai/releases) page and unpack it, or use the folder [P5-AI-Basics](P5-AI-Basics) from this repository.
 2. In your AI app, open the folder `P5-AI-Basics` as a project and enter: "Read P5-AI-Basics.md and start."
