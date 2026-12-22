@@ -1,0 +1,14 @@
+[project]
+name = "archiware-p5-mcp"
+version = "1.0.4"
+description = "Archiware P5 MCP server"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.27,<2",
+    "httpx",
+]
+
+[tool.uv]
+# Use only Python installed by uv. Probing /usr/bin/python3 on a fresh Mac
+# opens the installer for Apple's Command Line Tools.
+python-preference = "only-managed"

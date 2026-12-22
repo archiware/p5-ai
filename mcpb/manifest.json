@@ -1,0 +1,77 @@
+{
+  "manifest_version": "0.4",
+  "name": "archiware-p5",
+  "display_name": "Archiware P5",
+  "version": "1.0.4",
+  "description": "Set up, operate and check your Archiware P5 server (8.1 or later) in your own words. New: for now, please use it with a P5 test system, not in production.",
+  "author": {
+    "name": "Archiware",
+    "url": "https://www.archiware.com"
+  },
+  "icon": "icon.png",
+  "server": {
+    "type": "uv",
+    "entry_point": "src/server.py",
+    "mcp_config": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "${__dirname}",
+        "src/server.py"
+      ],
+      "env": {
+        "P5_HOST": "${user_config.p5_host}",
+        "P5_PORT": "${user_config.p5_port}",
+        "P5_USER": "${user_config.p5_user}",
+        "P5_PASSWORD": "${user_config.p5_password}"
+      }
+    }
+  },
+  "user_config": {
+    "p5_host": {
+      "type": "string",
+      "title": "P5 server address",
+      "description": "Host name or IP address of your P5 server, e.g. p5.example.local or 192.168.1.20",
+      "required": true
+    },
+    "p5_port": {
+      "type": "string",
+      "title": "P5 port",
+      "description": "Port of the P5 web interface",
+      "default": "8000",
+      "required": true
+    },
+    "p5_user": {
+      "type": "string",
+      "title": "P5 user",
+      "description": "The P5 user the AI logs in as",
+      "default": "admin",
+      "required": true
+    },
+    "p5_password": {
+      "type": "string",
+      "title": "Password",
+      "description": "Password of this P5 user",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "tools_generated": true,
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32"
+    ],
+    "runtimes": {
+      "python": ">=3.10"
+    }
+  },
+  "keywords": [
+    "archiware",
+    "p5",
+    "backup",
+    "archive"
+  ],
+  "license": "MIT"
+}

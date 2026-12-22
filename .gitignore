@@ -1,0 +1,16 @@
+# Python environment and caches
+venv/
+__pycache__/
+*.pyc
+
+# Call logs (P5_CALL_LOG)
+*.log
+
+# Local client configuration
+.mcp.json
+
+# Built extension bundles (mcpb/build.sh)
+*.mcpb
+
+# macOS
+.DS_Store
